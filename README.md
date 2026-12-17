@@ -7,4 +7,4 @@ Thành viên:
 - Thành viên:
   - Ma Hữu Ninh: Data Engineer & Pipeline
   - Trần Quốc Hưng (nhóm trưởng): AI Modeler
-  - Nguyễn Anh khoa: Web App & Báo cáo
+  - Nguyễn Anh khoa: Web App & AI Modeler
